@@ -1,0 +1,90 @@
+This is a clean, modern, and responsive landing page design for Deora Computer Centre. I have used a professional blue and white color scheme to give it an educational and trustworthy feel.
+
+How to use this:
+Copy the HTML into a file named index.html.
+
+Copy the CSS into a file named style.css.
+
+Keep both files in the same folder and open index.html in your browser.
+
+1. The HTML (index.html)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deora Computer Centre | Admission Open</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Deora <span>Computer Centre</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admission" class="btn-nav">Apply Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Shape Your Future with Tech Skills</h1>
+            <p>Join the leading computer institute in your area. Gain practical knowledge and industry-recognized certificates.</p>
+            <div class="alert-box">
+                <strong>📢 Admission Started!</strong> Limited Seats Available.
+            </div>
+            <a href="#admission" class="cta-button">Reserve Your Seat</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Students studying at Deora Computer Centre">
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2 class="section-title">Our Popular Courses</h2>
+        <div class="course-grid">
+            <div class="course-card"><h3>DCA</h3><p>Diploma in Computer Applications</p></div>
+            <div class="course-card"><h3>ADCA</h3><p>Advance Diploma in Computer Applications</p></div>
+            <div class="course-card"><h3>Typing</h3><p>Hindi & English Speed Training</p></div>
+            <div class="course-card"><h3>Adobe Photoshop</h3><p>Graphic Design & Photo Editing</p></div>
+            <div class="course-card"><h3>Coding</h3><p>C, C++, Java, Python & Web Dev</p></div>
+        </div>
+    </section>
+
+    <section id="contact" class="info-section">
+        <div class="info-container">
+            <div class="contact-details">
+                <h2>Contact Us</h2>
+                <p><strong>📍 Address:</strong> Main Road, Near City Plaza, Your City, 123456</p>
+                <p><strong>📞 Contact No:</strong> +91 98765-43210</p>
+                <p><strong>📧 Email:</strong> info@deoracomputer.com</p>
+            </div>
+            <div id="admission" class="admission-form">
+                <h2>Quick Admission</h2>
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                    <select>
+                        <option>Select Course</option>
+                        <option>DCA</option>
+                        <option>ADCA</option>
+                        <option>Coding</option>
+                    </select>
+                    <button type="submit">Submit Interest</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Deora Computer Centre. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
